@@ -1,0 +1,6 @@
+{
+  "name": "Alya & Rafi — Undangan Pernikahan Digital",
+  "description": "Undangan pernikahan digital interaktif bergaya buku cerita cat air dengan koreografi kamera paralaks 2.5D.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
